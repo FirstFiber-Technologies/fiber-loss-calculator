@@ -68,6 +68,21 @@
     .notes { margin-top: 26px; }
     .notes h2 { font-size: 16px; color: var(--navy); }
     .notes ul { margin: 8px 0 0 18px; padding: 0; color: var(--muted); font-size: 14px; }
+
+    .cta { display: flex; align-items: center; justify-content: space-between; gap: 24px;
+      flex-wrap: wrap; margin-top: 30px; padding: 22px 24px; border-radius: 14px;
+      background: linear-gradient(135deg, #1f3864 0%, #2f4f8a 100%); color: #fff; }
+    .cta-text h2 { margin: 0 0 6px; font-size: 18px; color: #fff; }
+    .cta-text p { margin: 0; font-size: 14px; color: rgba(255,255,255,.82); max-width: 620px; }
+    .cta-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+    .cta-primary, .cta-secondary { display: inline-block; padding: 10px 18px; border-radius: 8px;
+      font-size: 14px; font-weight: 600; text-decoration: none; white-space: nowrap; }
+    .cta-primary { background: var(--orange); color: #fff; }
+    .cta-primary:hover { filter: brightness(1.08); }
+    .cta-secondary { background: rgba(255,255,255,.12); color: #fff;
+      border: 1px solid rgba(255,255,255,.4); }
+    .cta-secondary:hover { background: rgba(255,255,255,.2); }
+    @media (max-width: 640px) { .cta { padding: 18px; } }
     .site-footer { border-top: 1px solid var(--line); background: var(--panel); padding: 18px 20px 26px;
       text-align: center; color: var(--muted); font-size: 13px; }
     .site-footer p { margin: 4px 0; }
@@ -244,6 +259,17 @@
       <li>Always keep a design margin (2–3 dB) for ageing, repairs and additional splices.</li>
     </ul>
   </div>
+  <section class="cta">
+    <div class="cta-text">
+      <h2>Planning a FTTH rollout?</h2>
+      <p>FirstFiber Technologies supplies OTDRs, splitters, ODN enclosures and test equipment.
+         Tell us your link budget target and we will recommend the right hardware.</p>
+    </div>
+    <div class="cta-actions">
+      <a class="cta-primary" href="https://firstfibertech.com/contact-us/" target="_blank" rel="noopener">Request a quote</a>
+      <a class="cta-secondary" href="https://firstfibertech.com/products/" target="_blank" rel="noopener">See products</a>
+    </div>
+  </section>
 </main>
 
 <footer class="site-footer">
